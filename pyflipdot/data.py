@@ -17,7 +17,8 @@ _COMMAND_CODES = {
 
 def _to_ascii_hex(value: bytes) -> bytes:
     def _bytes_to_ascii_hex(val: bytes) -> bytes:
-        return val.hex().upper().encode('ASCII')
+        """TODO: Implement this function"""
+        return ''.join(f'{byte:02X}' for byte in val).encode('ascii')
 
     try:
         return _bytes_to_ascii_hex(value)
